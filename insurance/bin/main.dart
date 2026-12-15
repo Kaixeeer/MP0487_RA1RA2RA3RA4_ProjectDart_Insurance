@@ -3,7 +3,7 @@ import 'package:insurance/src/internal.dart';
 import 'package:insurance/src/constants.dart';
 
 void main() {
-  // Initialize insurance data collections
+  // Initialize insurance data collections.
   List<Policy> policies = [
     Policy(
       id: AppConstants.defaultAutoInsuranceId,
